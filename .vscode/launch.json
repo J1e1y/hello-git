@@ -20,7 +20,8 @@
           "ignoreFailures": true
         }
       ],
-      "preLaunchTask": "C: build current file for debug"
+      "preLaunchTask": "C: build current file for debug",
+      "console": "integratedTerminal"
     }
   ]
 }
